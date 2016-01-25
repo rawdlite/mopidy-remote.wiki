@@ -41,15 +41,15 @@ Using mopidys mpd interface.
 
 play random track (out of a selection defined by a query construct.)
 example:
-curl --data '{"query": {u"artist": [u"Super Flu"]},"uris": ["spotify:","beetsloca:l"],"options": {"track": 5,"album": 0}}' http://192.168.0.2:6688/randomplay/1
+curl --data '{"query": {u"artist": [u"Super Flu"]},"uris": ["spotify:","beetsloca:l"],"options": {"track": 5,"album": 0}}' http://192.168.0.2:6680/remote/
 
 play random album (out of a selection defined by a query construct.)
 
-curl --data '{"query": {u"artist": [u"Solomun"]},"options": {"track": 0,"album": 1}}' http://192.168.0.2:6688/randomplay/1
+curl --data  '{"query": {u"artist": [u"Solomun"]},"options": {"track": 0,"album": 1}}' http://192.168.0.2:6680/remote/
 
 play more_by_(album|artist|genre)
 
-curl http://192.168.0.2:6688/randomplay/\?cmd\=more_of_artist
+curl http://192.168.0.2:6680/remote/\?cmd\=more_of_artist
 
 find related artists on LastFM
 
